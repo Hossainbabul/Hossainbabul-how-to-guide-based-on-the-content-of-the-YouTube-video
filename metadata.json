@@ -1,0 +1,5 @@
+{
+  "name": "TubeTutor",
+  "description": "Instantly convert YouTube videos into comprehensive study guides, how-to manuals, and educational summaries using Gemini 2.5.",
+  "requestFramePermissions": []
+}
